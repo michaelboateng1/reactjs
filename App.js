@@ -1,14 +1,24 @@
 import React from "react";
-import Footer from "./Footer";
-import Header from "./Header";
-import Main from "./Main";
 
 function App() {
   return (
     <div>
-      <Header />
-      <Main />
-      <Footer />
+      <div>
+        <input type="checkbox" />
+        <span>One</span>
+      </div>
+      <div>
+        <input type="checkbox" />
+        <span>Two</span>
+      </div>
+      <div>
+        <input type="checkbox" />
+        <span>Three</span>
+      </div>
+      <div>
+        <input type="checkbox" />
+        <span>Four</span>
+      </div>
     </div>
   );
 }
