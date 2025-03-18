@@ -1,24 +1,26 @@
 import React from "react";
 
-import { products } from "./Products/data";
+// import { products } from "./Products/data";
+import { todoData } from "./TODOList/todoData";
 
 // ! TODO List app
-// import ListItem from "./TODOList/ListItem";
+import ListItem from "./TODOList/ListItem";
 
 // Exercise
 // import Joke from "./Joke/Joke";
-import Product from "./Products/Product";
+// import Product from "./Products/Product";
 
 function App() {
-  const productsComponents = products.map((product) => <Product product={product} key={product.id} />);
+  // ! Products
+  // const productsComponents = products.map((product) => <Product product={product} key={product.id} />);
+
+  // ! TODO List
+  const todoComponents = todoData.map((data) => {
+    return <ListItem data={data} key={data.id} />;
+  });
   return (
     // TODO List App
-    // <div>
-    //   <ListItem />
-    //   <ListItem />
-    //   <ListItem />
-    //   <ListItem />
-    // </div>
+    <div>{todoComponents}</div>
 
     // ! Joke
     // <div>
@@ -29,7 +31,7 @@ function App() {
     // </div>
 
     // !Product
-    <div>{productsComponents}</div>
+    // <div>{productsComponents}</div>
   );
 }
 

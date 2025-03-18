@@ -1,10 +1,10 @@
 import React from "react";
 
-function ListItem() {
+function ListItem(props) {
   return (
     <div>
       <input type="checkbox" />
-      <span>One</span>
+      {!props.data.completed && <span>{props.data.task}</span>}
     </div>
   );
 }
