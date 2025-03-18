@@ -10,6 +10,7 @@ import { products } from "./Products/data";
 import Product from "./Products/Product";
 
 function App() {
+  const productsComponents = products.map((product) => <Product product={product} key={product.id} />);
   return (
     // TODO List App
     // <div>
@@ -28,9 +29,7 @@ function App() {
     // </div>
 
     // !Product
-    <div>
-      <Product products={products} />
-    </div>
+    <div>{productsComponents}</div>
   );
 }
 

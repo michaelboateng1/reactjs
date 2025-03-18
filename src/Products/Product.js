@@ -1,17 +1,7 @@
 import React from "react";
 
 function Product(props) {
-  return (
-    <>
-      {props.products.map((product) => {
-        return (
-          <div key={product.id}>
-            <h1>Product Name: {product.name}</h1>
-          </div>
-        );
-      })}
-    </>
-  );
+  return <h1>{props.product.name}</h1>;
 }
 
 export default Product;
