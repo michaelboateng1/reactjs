@@ -1,24 +1,14 @@
 import React from "react";
 
+import ListItem from "./TODOList/components/ListItem";
+
 function App() {
   return (
     <div>
-      <div>
-        <input type="checkbox" />
-        <span>One</span>
-      </div>
-      <div>
-        <input type="checkbox" />
-        <span>Two</span>
-      </div>
-      <div>
-        <input type="checkbox" />
-        <span>Three</span>
-      </div>
-      <div>
-        <input type="checkbox" />
-        <span>Four</span>
-      </div>
+      <ListItem />
+      <ListItem />
+      <ListItem />
+      <ListItem />
     </div>
   );
 }
