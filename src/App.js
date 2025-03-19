@@ -11,7 +11,10 @@ import React from "react";
 // import Product from "./Products/Product";
 
 // Class based components
-import Greeting from "./ClassBasedComponents/Greeting";
+// import Greeting from "./ClassBasedComponents/Greeting";
+
+// State
+import State from "./State/State";
 
 function App() {
   // ! Products
@@ -37,7 +40,10 @@ function App() {
     // <div>{productsComponents}</div>
 
     // ! Class Based component
-    <Greeting />
+    // <Greeting />
+
+    // ! React State
+    <State />
   );
 }
 
