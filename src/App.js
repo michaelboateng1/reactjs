@@ -1,26 +1,29 @@
 import React from "react";
 
 // import { products } from "./Products/data";
-import { todoData } from "./TODOList/todoData";
+// import { todoData } from "./TODOList/todoData";
 
 // ! TODO List app
-import ListItem from "./TODOList/ListItem";
+// import ListItem from "./TODOList/ListItem";
 
 // Exercise
 // import Joke from "./Joke/Joke";
 // import Product from "./Products/Product";
+
+// Class based components
+import Greeting from "./ClassBasedComponents/Greeting";
 
 function App() {
   // ! Products
   // const productsComponents = products.map((product) => <Product product={product} key={product.id} />);
 
   // ! TODO List
-  const todoComponents = todoData.map((data) => {
-    return <ListItem data={data} key={data.id} />;
-  });
+  // const todoComponents = todoData.map((data) => {
+  //   return <ListItem data={data} key={data.id} />;
+  // });
   return (
     // TODO List App
-    <div>{todoComponents}</div>
+    // <div>{todoComponents}</div>
 
     // ! Joke
     // <div>
@@ -32,6 +35,9 @@ function App() {
 
     // !Product
     // <div>{productsComponents}</div>
+
+    // ! Class Based component
+    <Greeting />
   );
 }
 
